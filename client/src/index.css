@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --color-p1: #f5f4f0;
+  --color-p2: #ffffff;
+  --color-s1: #1a1a1a;
+  --color-s2: #f0ede8;
+  --color-s3: #d4380d;
+  --color-primary: #6b6b6b;
+  --font-inter: "Inter", sans-serif;
+  --font-DM: "DM Mono", monospace;
+  --color-border-p1: #1a1a1a1f;
+  --color-border-p2: #1a1a1a;
+}
+
+@layer basic {
+  body {
+    font-family: var(--font-DM);
+    background-color: var(--color-p1);
+    position: relative;
+  }
+}
+
+@layer utilities {
+  .h2 {
+    @apply text-[28px] leading-[8px] font-medium mb-[32px] text-s1 font-inter tracking-[2px];
+  }
+  .h3 {
+    @apply text-[18px] leading-[6px] font-medium font-inter;
+  }
+  .p {
+    @apply text-[12px] leading-[6px] font-medium text-primary font-DM;
+  }
+  .p-primary {
+    @apply text-[12px] font-medium leading-[6px] tracking-[2px] text-s1;
+  }
+  .container {
+    @apply mx-auto;
+  }
+  .container-main {
+    @apply flex flex-col items-center justify-start py-[40px] px-[24px] relative top-[60px];
+  }
+  .table-header {
+    @apply flex items-center justify-start gap-1 text-primary text-[12px] font-medium leading-[6px];
+  }
+  .table-btn {
+    @apply border border-border-p1 bg-p2 py-[10px] px-3 hover:border-border-p2;
+  }
+  .btn-secon {
+    @apply text-[12px] bg-p2 border border-border-p1 py-4;
+  }
+  .btn-primary {
+    @apply bg-s1 text-p2 hover:bg-s3 py-4 text-[12px] text-p2;
+  }
+  .user-info {
+    @apply border border-border-p1 bg-p2 p-6 flex flex-col w-full;
+  }
+  .label {
+    @apply text-[12px] text-primary mb-2;
+  }
+  .user-info-box {
+    @apply flex justify-between mb-3 w-full flex flex-1;
+  }
+  .input-row {
+    @apply flex flex-col;
+  }
+  .input-field {
+    @apply py-3 px-4 bg-s2 border border-border-p1 rounded-[2px] mb-5 outline-none text-[14px] font-inter text-s1 w-[384px] text-[16px] font-normal;
+  }
+  .empty-box {
+    @apply w-5 h-5 bg-s3;
+  }
+  .input-field-second {
+    @apply max-w-[48px] border border-border-p1 rounded-[4px] bg-s2 py-3 px-4 aspect-square text-center;
+  }
+  .input-field-select {
+    @apply py-3 px-4 bg-s2 border border-border-p1 rounded-[2px] mb-5 outline-none text-[14px] font-inter text-s1 text-[16px] font-normal;
+  }
+}
